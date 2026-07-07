@@ -1,7 +1,8 @@
-streamlit==1.38.0
+streamlit
 pandas
 numpy
 scikit-learn
 shap
 matplotlib
 joblib
+openpyxl
